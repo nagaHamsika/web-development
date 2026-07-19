@@ -1,0 +1,25 @@
+.buttonsize{
+    height:30px;
+    width:230px;
+   background-color:rgb(43, 55, 226);
+   border-radius: 4px;
+   border-color: rgb(51, 10, 118);
+   color:white;
+}
+.box{
+    width:260px;
+    border:1px solid grey;
+    margin:10px auto;
+    display:block;
+    padding:20px 12px;
+    text-align: center;
+    border-radius:10px;
+}
+.size{
+    height:30px;
+    width:222px;
+}
+.para{
+    text-align: center;
+    color: gray;
+}

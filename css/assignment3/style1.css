@@ -1,0 +1,13 @@
+.image2{
+    width:50px;
+    margin: 16px auto;
+    display:block;
+}
+.box{
+    border:1px solid grey;
+    width:340px;
+    padding:16px ;
+    margin:16px auto;
+    border-radius: 10px;
+    text-align: center;
+}

@@ -1,0 +1,19 @@
+.baj{
+    padding:10px 12px;
+    color:grey;
+}
+.box{
+    width:260px;
+    border:1px solid grey;
+    border-radius:10px;
+    margin:12px auto;
+    
+}
+.alignment{
+    text-align: center;
+}
+.size{
+    
+    width:222px;
+    height: 30px;
+}
