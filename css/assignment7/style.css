@@ -1,0 +1,66 @@
+img{
+    width:250px;
+    height:300px;
+    object-fit:cover;
+    object-position:bottom;
+    filter:grayscale(100%);
+    transform:skew(50deg);
+}
+.bgimage{
+    height:480px;
+    width:1000px;
+    margin: auto;
+    padding:10px;
+    object-fit:cover;
+    background-repeat:no-repeat;
+    background-image:url('photo-1555939594-58d7cb561ad1.avif');
+    color:aliceblue;
+    align-items:center;
+    filter:opacity(100%);
+    box-sizing: border-box;
+    transform:rotate(10deg) translate(50%,50%);
+    
+    
+}
+.heading{
+    text-align:center;
+    
+    filter:brightness(100%);
+}
+.child::first-line{
+color:rgb(30, 162, 210);
+font-size:30px;
+}
+.child::first-letter{
+    color:blue;
+    font-size:100px;
+}
+::selection{
+    color:blue;
+    background-color:yellow;
+}
+.child:hover{
+    color:blue;
+    cursor:pointer;
+}
+.child::nth-child(3n){
+    color:rgb(43, 226, 73);
+}
+.email:focus{
+    outline:none;
+    border: 1px solid rgb(255, 0, 162);
+}
+.btn:active{
+    background-color:rgb(255, 0, 162);
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    cursor:pointer;
+}
+.btn::before{
+    content:"click me";
+}
+.btn::after{
+    content:"@gmail.com";
+}
