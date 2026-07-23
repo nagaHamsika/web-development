@@ -48,8 +48,21 @@ function bmi() {
     let height = parseFloat(document.getElementById("height").value);
     let weight = parseFloat(document.getElementById("weight").value);
 
-    let Bmi = (weight / (height * height)).toFixed(2);
+    let Bmi = (weight / (height * height)).toFixed(1);
 
     console.log(Bmi);
     document.getElementById("result").innerText = "Your BMI is: " + Bmi;
+    
+    if (Bmi<18.5){
+        result.innerText="under weight";
+    }
+    else if(Bmi>=18.5 && Bmi<=24.9){
+        result.innerText="Healthy weight";
+    }
+    else if(Bmi>=25.5 && Bmi<=29.9){
+        result.innerText="over weight";
+    }
+    else if(Bmi>=30.0){
+        result.innerText="obese";
+    }
 }
